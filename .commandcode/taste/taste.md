@@ -1,0 +1,1 @@
+- When working on long-running mobile service apps, avoid adding extra performance or resource overhead; even small efficiency improvements are worth prioritizing. Confidence: 0.95
