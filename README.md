@@ -52,7 +52,8 @@ Kocoa Beam features a complete UI redesign with:
 
 ### Settings
 ![Kocoa Beam Settings](docs/images/screenshot_settings.png)
-*The updated Settings screen keeps engine, frontend, USB, and app options in flatter grouped surfaces with stronger light-mode contrast.*
+![Kocoa Beam Settings Dark](docs/images/screenshot_settings_dark.png)
+*The updated Settings screen now includes a cleaner About Kocoa Beam section with tighter typography, a simpler intro card, and polished light and dark mode presentation.*
 
 ### Profile Editor
 ![Kocoa Beam Profile Editor](docs/images/screenshot_editor.png)
