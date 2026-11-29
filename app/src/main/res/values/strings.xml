@@ -93,8 +93,12 @@
     <string name="ChangelogOK">OK</string>
 
     <string name="About">About Kocoa Beam</string>
-    <string name="IntroTitle">What is Kocoa Beam?</string>
-    <string name="IntroText">Kocoa Beam is a Kotlin rewrite of Beam Klipper with a brand new UI and dramatically smaller size (138 MB → 36 MB).\n\nKey differences:\n• Kotlin — null-safe, leak-free coroutines\n• 10 concurrent instances (vs 4)\n• Native Android timelapse (no FFmpeg)\n• Klipper AND Kalico firmware support\n• Brutalist UI with Paper/Honey/Ink palette\n\n1. Tap \"+\" to create a printer profile.\n2. Tap the Run button to start the engine.\n3. Open Fluidd or Mainsail to control your printer.\n4. Use settings to switch engines and frontends.\n\nAll processing happens locally on your device.</string>
+    <string name="IntroTitle">Modern Klipper host for Android</string>
+    <string name="IntroText">Beam Klipper rebuilt in Kotlin for Android. Lighter, cleaner, and fully local.</string>
+    <string name="AboutFactInstancesTitle">%1$d printer slots</string>
+    <string name="AboutFactInstancesSubtitle">Run up to %1$d local printer profiles from one device.</string>
+    <string name="AboutFactFirmwareTitle">Klipper + Kalico</string>
+    <string name="AboutFactFirmwareSubtitle">Switch firmware and web frontend without leaving the app.</string>
     <string name="GitHubRepo">GitHub repository</string>
     <string name="OriginalBeamKlipper">Original: Beam Klipper by utkabobr</string>
     <string name="CreditsTitle">Credits</string>
@@ -102,6 +106,10 @@
     <string name="AppSettings">App settings</string>
     <string name="EngineFrontend">Engine &amp; Frontend</string>
     <string name="QuickStart">Quick start</string>
+    <string name="QuickStartStep1">Tap + on the home screen to create a printer profile.</string>
+    <string name="QuickStartStep2">Start the engine for the profile you want to run.</string>
+    <string name="QuickStartStep3">Open Fluidd or Mainsail to control the printer.</string>
+    <string name="QuickStartStep4">Use Settings for firmware, frontend, USB naming, and language.</string>
     <string name="PrivacyNote">Everything runs on your device. No data leaves your phone.</string>
     <string name="SelectIcon">Choose an icon</string>
     <string name="Done">Done</string>

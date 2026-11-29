@@ -86,8 +86,12 @@
     <string name="ChangelogOK">确定</string>
 
     <string name="About">关于 Kocoa Beam</string>
-    <string name="IntroTitle">什么是 Kocoa Beam？</string>
-    <string name="IntroText">Kocoa Beam 是 Beam Klipper 的 Kotlin 重写版，拥有全新的界面和更小的体积（138 MB → 36 MB）。\n\n主要特点：\n• Kotlin — 空安全、无泄漏协程\n• 10 个并发实例（对比 4 个）\n• 原生 Android 延时摄影（无需 FFmpeg）\n• 支持 Klipper 和 Kalico 固件\n• 采用纸/蜜/墨配色的粗野主义 UI\n\n使用方法：\n1. 点击「+」创建打印机配置。\n2. 点击运行按钮启动引擎。\n3. 打开 Fluidd 或 Mainsail 控制打印机。\n4. 使用设置切换引擎和前端界面。\n\n所有处理都在设备本地进行。</string>
+    <string name="IntroTitle">面向 Android 的现代 Klipper 主机</string>
+    <string name="IntroText">Kocoa Beam 用 Kotlin 重构了 Beam Klipper，带来更小的体积、更清爽的设置风界面，以及适用于手机、平板和电视盒子的本地优先控制体验。</string>
+    <string name="AboutFactInstancesTitle">%1$d 个打印机槽位</string>
+    <string name="AboutFactInstancesSubtitle">可在一台设备上运行最多 %1$d 个本地打印机配置。</string>
+    <string name="AboutFactFirmwareTitle">Klipper + Kalico</string>
+    <string name="AboutFactFirmwareSubtitle">无需离开应用即可切换固件和 Web 前端。</string>
     <string name="GitHubRepo">GitHub 代码库</string>
     <string name="OriginalBeamKlipper">原作：utkabobr 的 Beam Klipper</string>
     <string name="CreditsTitle">致谢</string>
@@ -95,6 +99,10 @@
     <string name="AppSettings">应用设置</string>
     <string name="EngineFrontend">固件与界面</string>
     <string name="QuickStart">快速入门</string>
+    <string name="QuickStartStep1">在首页点击 + 创建打印机配置。</string>
+    <string name="QuickStartStep2">启动你要运行的配置对应的引擎。</string>
+    <string name="QuickStartStep3">打开 Fluidd 或 Mainsail 来控制打印机。</string>
+    <string name="QuickStartStep4">在设置中调整固件、前端、USB 命名和语言。</string>
     <string name="PrivacyNote">所有操作都在设备上完成。您的数据不会离开手机。</string>
     <string name="SelectIcon">选择图标</string>
     <string name="Done">完成</string>

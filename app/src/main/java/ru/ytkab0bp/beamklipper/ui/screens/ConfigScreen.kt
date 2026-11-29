@@ -27,6 +27,7 @@ import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.background
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -260,22 +261,42 @@ fun ConfigScreen(
 
         Spacer(Modifier.height(28.dp))
         BrutalSectionHeader(stringResource(R.string.About))
-        BrutalTile(
-            modifier = Modifier.fillMaxWidth(),
-            background = tileBg
+        Surface(
+            shape = MaterialTheme.shapes.large,
+            color = tileBg,
+            tonalElevation = 0.dp,
+            shadowElevation = 0.dp
         ) {
             Column {
-                Text(
-                    text = stringResource(R.string.IntroTitle),
-                    style = MaterialTheme.typography.headlineSmall,
-                    color = onSurface
-                )
-                Spacer(Modifier.height(12.dp))
-                Text(
-                    text = stringResource(R.string.IntroText),
-                    style = MaterialTheme.typography.bodyLarge,
-                    color = onSurface
-                )
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 20.dp, vertical = 18.dp)
+                ) {
+                    Text(
+                        text = stringResource(R.string.IntroText),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = onSurface
+                    )
+                }
+            }
+        }
+
+        Spacer(Modifier.height(12.dp))
+        Surface(
+            shape = MaterialTheme.shapes.large,
+            color = tileBg,
+            tonalElevation = 0.dp,
+            shadowElevation = 0.dp
+        ) {
+            Column {
+                AboutStepRow(step = "1", text = stringResource(R.string.QuickStartStep1))
+                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                AboutStepRow(step = "2", text = stringResource(R.string.QuickStartStep2))
+                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                AboutStepRow(step = "3", text = stringResource(R.string.QuickStartStep3))
+                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                AboutStepRow(step = "4", text = stringResource(R.string.QuickStartStep4))
             }
         }
 
@@ -286,7 +307,7 @@ fun ConfigScreen(
         ) {
             Text(
                 text = stringResource(R.string.PrivacyNote),
-                style = MaterialTheme.typography.bodySmall,
+                style = MaterialTheme.typography.bodyMedium,
                 color = onSurfaceVariant
             )
         }
@@ -299,14 +320,14 @@ fun ConfigScreen(
             Column {
                 Text(
                     text = stringResource(R.string.CreditsTitle),
-                    style = MaterialTheme.typography.headlineSmall,
+                    style = MaterialTheme.typography.titleMedium,
                     color = onSurface
                 )
                 Spacer(Modifier.height(12.dp))
                 Text(
                     text = stringResource(R.string.CreditsText),
                     style = MaterialTheme.typography.bodyMedium,
-                    color = onSurface
+                    color = onSurfaceVariant
                 )
             }
         }
@@ -481,6 +502,39 @@ private fun BrutalActionRow(
                 modifier = Modifier.size(20.dp)
             )
         }
+    }
+}
+
+@Composable
+private fun AboutStepRow(step: String, text: String) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 16.dp, vertical = 14.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Surface(
+            modifier = Modifier.size(34.dp),
+            shape = RoundedCornerShape(11.dp),
+            color = MaterialTheme.colorScheme.surfaceContainerHighest,
+            tonalElevation = 0.dp,
+            shadowElevation = 0.dp
+        ) {
+            Box(contentAlignment = Alignment.Center) {
+                Text(
+                    text = step,
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.onSurface
+                )
+            }
+        }
+        Spacer(Modifier.width(14.dp))
+        Text(
+            text = text,
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurface,
+            modifier = Modifier.weight(1f)
+        )
     }
 }
 

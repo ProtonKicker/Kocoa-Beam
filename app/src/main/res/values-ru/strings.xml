@@ -88,8 +88,12 @@
     <string name="ChangelogOK">ОК</string>
 
     <string name="About">О Kocoa Beam</string>
-    <string name="IntroTitle">Что такое Kocoa Beam?</string>
-    <string name="IntroText">Kocoa Beam — это Kotlin-переработка Beam Klipper с новым интерфейсом и значительно меньшим размером (138 МБ → 36 МБ).\n\nОсновные особенности:\n• Kotlin — безопасность от null, корутины без утечек\n• 10 параллельных экземпляров (против 4)\n• Нативная съёмка таймлапсов на Android (без FFmpeg)\n• Поддержка прошивок Klipper и Kalico\n• Брутальный UI с палитрой «Бумага/Мёд/Чернила»\n\nКак пользоваться:\n1. Нажмите «+», чтобы создать профиль принтера.\n2. Нажмите кнопку запуска, чтобы запустить движок.\n3. Откройте Fluidd или Mainsail для управления принтером.\n4. Используйте настройки для переключения движков и интерфейсов.\n\nВся обработка выполняется локально на вашем устройстве.</string>
+    <string name="IntroTitle">Современный Klipper-хост для Android</string>
+    <string name="IntroText">Kocoa Beam заново собирает Beam Klipper на Kotlin: приложение стало легче, интерфейс — чище, а локальное управление удобно для телефонов, планшетов и ТВ-боксов.</string>
+    <string name="AboutFactInstancesTitle">%1$d слота принтеров</string>
+    <string name="AboutFactInstancesSubtitle">Запускайте до %1$d локальных профилей принтеров на одном устройстве.</string>
+    <string name="AboutFactFirmwareTitle">Klipper + Kalico</string>
+    <string name="AboutFactFirmwareSubtitle">Переключайте прошивку и веб-интерфейс прямо в приложении.</string>
     <string name="GitHubRepo">Репозиторий GitHub</string>
     <string name="OriginalBeamKlipper">Оригинал: Beam Klipper от utkabobr</string>
     <string name="CreditsTitle">Благодарности</string>
@@ -97,6 +101,10 @@
     <string name="AppSettings">Настройки приложения</string>
     <string name="EngineFrontend">Движок и веб-интерфейс</string>
     <string name="QuickStart">Быстрый старт</string>
+    <string name="QuickStartStep1">Нажмите + на главном экране, чтобы создать профиль принтера.</string>
+    <string name="QuickStartStep2">Запустите движок для профиля, который хотите использовать.</string>
+    <string name="QuickStartStep3">Откройте Fluidd или Mainsail для управления принтером.</string>
+    <string name="QuickStartStep4">В настройках меняйте прошивку, фронтенд, USB-имена и язык.</string>
     <string name="PrivacyNote">Всё работает на вашем устройстве. Данные не покидают ваш телефон.</string>
     <string name="SelectIcon">Выберите иконку</string>
     <string name="Done">Готово</string>
