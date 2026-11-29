@@ -59,17 +59,6 @@ Kocoa Beam features a complete UI redesign with:
 ![Kocoa Beam Profile Editor](docs/images/screenshot_editor.png)
 *The profile editor now uses clearer bordered fields and a simpler layout for adding or editing printer instances.*
 
-### Fluidd Frontend (Klipper)
-![Fluidd Frontend](docs/images/screenshot_fluidd.png)
-*Klipper firmware paired with the Fluidd frontend in Kocoa Beam's engine and frontend settings.*
-
-### Kalico + Fluidd
-![Kalico with Fluidd](docs/images/screenshot_kalico_fluidd.png)
-*Kalico firmware paired with the Fluidd frontend in the same settings flow.*
-
-### Kalico + Mainsail
-![Kalico with Mainsail](docs/images/screenshot_kalico_mainsail.png)
-*Kalico firmware paired with the Mainsail frontend configuration.*
 
 ## Choosing the Right Package
 
