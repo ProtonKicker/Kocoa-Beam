@@ -61,15 +61,15 @@ Kocoa Beam features a complete UI redesign with:
 
 ### Fluidd Frontend (Klipper)
 ![Fluidd Frontend](docs/images/screenshot_fluidd.png)
-*Fluidd web frontend served by Kocoa Beam over local network — fast, responsive touch interface for printer control.*
+*Klipper firmware paired with the Fluidd frontend in Kocoa Beam's engine and frontend settings.*
 
 ### Kalico + Fluidd
 ![Kalico with Fluidd](docs/images/screenshot_kalico_fluidd.png)
-*Kalico firmware engine with Fluidd frontend — all four engine/frontend combinations verified working.*
+*Kalico firmware paired with the Fluidd frontend in the same settings flow.*
 
 ### Kalico + Mainsail
 ![Kalico with Mainsail](docs/images/screenshot_kalico_mainsail.png)
-*Kalico firmware engine with Mainsail frontend configuration.*
+*Kalico firmware paired with the Mainsail frontend configuration.*
 
 ## Choosing the Right Package
 
