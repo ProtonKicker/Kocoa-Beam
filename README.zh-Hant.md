@@ -46,15 +46,15 @@ Kocoa Beam 具有完全的 UI 重新設計：
 
 ### 主介面
 ![Kocoa Beam 主介面](docs/images/screenshot_main.png)
-*更新後的 Profiles 主介面採用分組卡片、彩色圖示與懸浮操作布局，整體更接近簡潔的系統應用風格。*
+*現在改成左側淺色、右側深色的拼接展示，可以更直觀看到更新後的 Profiles 主介面、分組卡片、彩色圖示與懸浮操作布局。*
 
 ### 設定頁面
 ![Kocoa Beam 設定](docs/images/screenshot_settings.png)
-*新的設定頁把固件、前端、USB 與應用選項整理進更扁平的分組區塊裡，淺色模式下的層次也更清楚。*
+*設定頁現在使用左淺右深的拼接截圖，直接展示 About Kocoa Beam 區塊與分組布局在兩種主題下的效果。*
 
-### 設定檔編輯器
-![Kocoa Beam 設定檔編輯器](docs/images/screenshot_editor.png)
-*新的設定檔編輯器使用更清楚的描邊輸入框與更簡單的版面，方便新增或編輯印表機執行個體。*
+### 新增執行個體頁面
+![Kocoa Beam 新增執行個體頁面](docs/images/screenshot_editor.png)
+*新增執行個體頁面也改成了淺色與深色並排展示，更清楚地呈現描邊輸入框、更簡潔的表單版面，以及兩種主題下的一致性。*
 
 ## 選擇正確的安裝包
 

@@ -48,16 +48,15 @@ Kocoa Beam features a complete UI redesign with:
 
 ### Main Interface
 ![Kocoa Beam Main Screen](docs/images/screenshot_main.png)
-*The refreshed Profiles screen uses grouped cards, colorful badges, and a floating action layout for a cleaner MIUI-style presentation.*
+*Light mode is shown on the left and dark mode on the right, giving a quick side-by-side view of the refreshed Profiles screen, grouped cards, colorful badges, and floating action layout.*
 
 ### Settings
 ![Kocoa Beam Settings](docs/images/screenshot_settings.png)
-![Kocoa Beam Settings Dark](docs/images/screenshot_settings_dark.png)
-*The updated Settings screen now includes a cleaner About Kocoa Beam section with tighter typography, a simpler intro card, and polished light and dark mode presentation.*
+*The Settings page now uses a joined light-and-dark preview, with light mode on the left and dark mode on the right, to show the cleaner About Kocoa Beam section and polished grouped layout in both themes.*
 
-### Profile Editor
-![Kocoa Beam Profile Editor](docs/images/screenshot_editor.png)
-*The profile editor now uses clearer bordered fields and a simpler layout for adding or editing printer instances.*
+### Add Instance
+![Kocoa Beam Add Instance](docs/images/screenshot_editor.png)
+*The add-instance page is also shown as a joined light/dark pair, highlighting the clearer bordered fields, simpler form layout, and matching theme treatment.*
 
 
 ## Choosing the Right Package
